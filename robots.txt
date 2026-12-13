@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://timer-com.github.io/neo-sity-10/
